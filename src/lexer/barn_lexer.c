@@ -68,7 +68,7 @@ barn_lexer_store_file_lines(barn_lexer_t* lexer, const char* filename)
     BARN_NO_NULL(f);
 
     char line_buffer[MAX_LINE_LENGTH];
-    char current_char;
+    int current_char;
 
     int line_index = 0;
     int char_index = 0;
